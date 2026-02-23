@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Abrian Hiskia Siregar 👋
 
-<!--
-**abrianhiskiasiregar/abrianhiskiasiregar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Informatics Student | UI/UX Designer | Data Analyst  
+Bridging Technical Innovation with Administrative Precision.
 
-Here are some ideas to get you started:
+📍 Medan, Indonesia  
+📧 abrianhiskiasiregar@gmail.com  
+🔗 [LinkedIn](https://linkedin.com/in/abrian-hiskia-siregar)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+- **Programming:** Python, JavaScript, HTML/CSS, React, Next.js, Laravel
+- **UI/UX, Graphic Design Tools:** Figma, Canva
+- **Data:** Excel, Data Visualization, Python Analysis
+
+---
+
+## 📂 Projects
+- **[abrian-portfolio](https://github.com/abrianhiskiasiregar/abrian-portfolio)** - Modern portfolio website
+
+---
+
+## 📈 GitHub Stats
+![Abrian's GitHub stats](https://github-readme-stats.vercel.app/api?username=abrianhiskiasiregar&show_icons=true&theme=dark&count_private=true)
